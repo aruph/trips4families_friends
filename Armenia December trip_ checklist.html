@@ -1,0 +1,92 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Armenia December trip: checklist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF2EF; --surface:#FFFFFF; --ink:#16302B; --muted:#55685F; --line:#CFDAD3;
+  --red:#B04A12; --sea:#2C4F9E; --gold:#D99A1E; --jade:#2F6B55; --chip:#E1E9E4; --on-red:#FFFFFF;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0F1C19;--surface:#17271F;--ink:#E4ECE8;--muted:#9DB0A7;--line:#2B3F36;--red:#F2A074;--sea:#8FA9EE;--gold:#E8B54A;--jade:#6FBF9A;--chip:#22352C;--on-red:#14211B}
+}
+:root[data-theme="dark"]{--bg:#0F1C19;--surface:#17271F;--ink:#E4ECE8;--muted:#9DB0A7;--line:#2B3F36;--red:#F2A074;--sea:#8FA9EE;--gold:#E8B54A;--jade:#6FBF9A;--chip:#22352C;--on-red:#14211B}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 "Be Vietnam Pro",system-ui,-apple-system,Segoe UI,sans-serif}
+h1,h2{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:34px 0 18px}
+h1{font-size:clamp(2rem,7vw,3.2rem)}
+header p{color:var(--muted);margin:10px 0 0;max-width:56ch}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line)}
+.track{height:12px;border-radius:999px;background:var(--chip);overflow:hidden}
+.fill{height:100%;width:0;background:linear-gradient(90deg,var(--red),var(--gold),var(--sea));transition:width .3s}
+@media (prefers-reduced-motion:reduce){.fill{transition:none}}
+.barrow{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:.9rem;color:var(--muted)}
+.barrow button{font:inherit;font-size:.85rem;background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:4px 12px;cursor:pointer}
+.barrow label{display:flex;gap:6px;align-items:center;cursor:pointer}
+section{margin:22px 0}
+section h2{font-size:1.4rem;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+section h2 small{font-family:"Be Vietnam Pro",sans-serif;font-size:.85rem;color:var(--muted)}
+section>p{margin:4px 0 10px;color:var(--muted);font-size:.9rem}
+ul{list-style:none;margin:0;padding:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+li{border-top:1px solid var(--line)}
+li:first-child{border-top:0}
+li label{display:grid;grid-template-columns:26px 1fr;gap:10px;padding:12px 14px;cursor:pointer;align-items:start}
+li input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--jade)}
+li .txt b{font-weight:600}
+li .txt span.n{display:block;font-size:.86rem;color:var(--muted)}
+li.done .txt b{text-decoration:line-through;text-decoration-color:var(--jade);color:var(--muted)}
+.hot{display:inline-block;font-size:.72rem;font-weight:600;background:var(--red);color:var(--on-red);border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:2px}
+body.hide li.done{display:none}
+input:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+footer{color:var(--muted);font-size:.85rem;padding:20px 0 50px}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>Book it, pack it, tick it: Armenia</h1>
+  <p>Group checklist for Yerevan, Garni-Geghard and Tsaghkadzor. Ticks save on this device.</p>
+</header>
+<div class="bar"><div class="wrap">
+  <div class="track"><div class="fill" id="fill"></div></div>
+  <div class="barrow"><span id="prog">0 of 0 done</span>
+    <span style="display:flex;gap:10px;align-items:center"><label><input type="checkbox" id="hide"> Hide done</label><button id="reset" type="button">Clear all</button></span></div>
+</div></div>
+<main class="wrap" id="main"></main>
+<footer class="wrap">Confirm visa rules, show times and flight schedules a week before departure.</footer>
+<script>
+const S=[{"t": "Visas & documents", "n": "Every traveller, Indian and Canadian passports alike.", "i": [["Passport valid 6+ months past arrival", "", ""], ["Indian passports: apply for the Armenian e-visa", "Use the official portal and allow processing time.", "now"], ["Canadian passports: confirm visa status on mfa.am", "", "now"], ["Print hotel and onward-ticket proof", "", ""], ["Travel insurance covering skiing", "", ""]]}, {"t": "Flights", "n": "", "i": [["India crew: book into Yerevan (EVN)", "Connect via Gulf or Istanbul.", "now"], ["Arup and wife: Mumbai (BOM) onward to EVN", "", "now"], ["Return flight from EVN", "", ""], ["Check winter weather delays", "", ""]]}, {"t": "Stays", "n": "December is peak season; book early.", "i": [["Yerevan hotel, 4 nights", "", "now"], ["Confirm buffet breakfast is in the rate", "", ""]]}, {"t": "Activities & tables", "n": "", "i": [["Private driver for Garni and Geghard (Day 2)", "", ""], ["Private driver for Tsaghkadzor and Sevan (Day 3)", "", ""], ["Brandy tour booking", "", ""], ["Ski rental", "", ""], ["Group dinner reservation: Dolmama", "", ""], ["Skin clinic appointment for wife", "", ""]]}, {"t": "Money, phone, apps", "n": "", "i": [["Some Armenian dram (AMD) in cash", "Markets prefer cash; cards work in cafes.", ""], ["Card with no foreign-transaction fee", "", ""], ["eSIM or local SIM sorted", "", ""], ["Install Yandex Go and GG", "", ""], ["Offline Google Maps: Yerevan and the Garni-Sevan roads", "", ""], ["Offline Armenian in Google Translate", "", ""], ["Shared expense group set up (Splitwise)", "", ""]]}, {"t": "Pack for Yerevan", "n": "Cold and dry.", "i": [["Warm coat, hat, gloves", "", ""], ["Waterproof boots", "", ""], ["Layers for museums", "", ""], ["Going-out outfit", "", ""]]}, {"t": "Pack for the mountains", "n": "Snow and wind.", "i": [["Thermals and waterproof shell", "", ""], ["Goggles, sunglasses, gloves", "", ""], ["Microspikes for icy paths", "", ""], ["Lip balm and sunscreen", "", ""]]}, {"t": "Everything else", "n": "", "i": [["Plug adapter: Types C and F, 230V", "", ""], ["Basic meds + motion-sickness tablets", "", ""], ["Veg phrase saved: \"Yes mis chem utum\"", "I don't eat meat", ""], ["Agree as a group: no rental scooters", "Winter roads are icy.", ""]]}];
+const KEY="armenia-dec-checklist-v1";
+let st={};try{st=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){st={}}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const main=document.getElementById("main");
+const E=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+main.innerHTML=S.map((s,si)=>`<section><h2>${E(s.t)}<small id="c${si}"></small></h2>${s.n?`<p>${E(s.n)}</p>`:""}<ul>${s.i.map((it,ii)=>{const id=`i${si}-${ii}`;return `<li id="li-${id}"><label><input type="checkbox" data-id="${id}" data-s="${si}"><span class="txt"><b>${E(it[0])}</b>${it[2]==="now"?'<span class="hot">Do now</span>':''}${it[1]?`<span class="n">${E(it[1])}</span>`:""}</span></label></li>`}).join("")}</ul></section>`).join("");
+const boxes=[...document.querySelectorAll('input[data-id]')];
+function update(){
+  let done=0;
+  boxes.forEach(b=>{b.checked=!!st[b.dataset.id];document.getElementById("li-"+b.dataset.id).classList.toggle("done",b.checked);if(b.checked)done++;});
+  document.getElementById("fill").style.width=(boxes.length?done/boxes.length*100:0)+"%";
+  document.getElementById("prog").textContent=done+" of "+boxes.length+" done";
+  S.forEach((s,si)=>{const bs=boxes.filter(b=>b.dataset.s==si);document.getElementById("c"+si).textContent=bs.filter(b=>b.checked).length+"/"+bs.length;});
+}
+boxes.forEach(b=>b.addEventListener("change",()=>{st[b.dataset.id]=b.checked;save();update();}));
+document.getElementById("reset").addEventListener("click",()=>{if(confirm("Clear every tick?")){st={};save();update();}});
+const hide=document.getElementById("hide");
+hide.addEventListener("change",()=>document.body.classList.toggle("hide",hide.checked));
+update();
+</script>
+</body>
+</html>
+
+</body></html>
